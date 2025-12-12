@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mori Bakery</title>
+  <meta name="description" content="Mori Bakery — roti fresh-bake, sourdough, pastry, dan cake. Website statis modern (light creamy) untuk tugas kuliah." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#home" aria-label="Mori Bakery">
+      <img src="assets/img/logo.png" alt="Mori Bakery" class="nav-logo">
+    </a>
+
+    <nav class="nav-links" data-nav>
+      <a href="#home">Beranda</a>
+      <a href="#about">Tentang</a>
+      <a href="#products">Produk</a>
+      <a href="#order">Pemesanan</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn primary" target="_blank" href="https://wa.me/62XXXXXXXXXX">Chat WhatsApp</a>
+      <button class="btn burger" data-burger aria-label="Buka menu">☰</button>
+    </div>
+  </div>
+
+  <div class="container drawer" data-drawer style="display:none">
+    <div class="panel">
+      <a class="btn" href="#home">Beranda</a>
+      <a class="btn" href="#about">Tentang</a>
+      <a class="btn" href="#products">Produk</a>
+      <a class="btn" href="#order">Pemesanan</a>
+      <a class="btn" href="#contact">Kontak</a>
+      <a class="btn primary" target="_blank" href="https://wa.me/62XXXXXXXXXX">Chat WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-photo" id="home">
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-center">
+    <h1>Mori Bakery</h1>
+    <p>Roti fresh setiap hari, dibuat dengan proses yang konsisten untuk rasa yang hangat.</p>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="#products">Lihat Menu Kami</a>
+      <a class="btn" href="#order">Cara Pesan</a>
+    </div>
+
+    <div class="hero-info">
+      <span class="pill">Buka: Senin–Minggu • 08.00–21.00</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-title">
+      <div>
+        <h2>Tentang Mori Bakery</h2>
+      </div>
+    </div>
+
+    <div class="bento">
+      <div class="panel soft reveal">
+        <h3 style="margin:0 0 8px">Rasa konsisten, proses terukur.</h3>
+        <p style="margin:0; color:var(--muted); line-height:1.7">
+          Mori Bakery berfokus pada kualitas bahan dan standar proses produksi agar produk stabil dari segi rasa dan tekstur.
+          Produk unggulan menggunakan fermentasi alami (sourdough) untuk menghasilkan aroma khas dan crust yang menarik,
+          serta pastry yang dipanggang harian untuk menjaga kerenyahan.
+        </p>
+      </div>
+
+      <div class="bento-right">
+        <div class="panel reveal">
+          <h3 style="margin:0 0 10px">Jam Operasional</h3>
+          <p style="margin:0; color:var(--muted)">Senin–Minggu • 08.00–21.00</p>
+          <p style="margin:10px 0 0; color:var(--muted)">Alamat: Jl.Raya Puspitek</p>
+        </div>
+        <div class="panel reveal">
+          <h3 style="margin:0 0 10px">Promo</h3>
+          <ul class="steps">
+            <li><b>Bundling</b> Beli 2 Milk Bun Gratis 1.</li>
+            <li><b>Last call</b> diskon 20.00–21.00.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-title">
+      <div>
+        <h2>Menu Unggulan</h2>
+      </div>
+      <a class="btn" target="_blank" href="https://wa.me/6285695453787">Minta katalog lengkap</a>
+    </div>
+
+    <div class="grid" data-featured></div>
+  </div>
+</section>
+
+<section class="section" id="order">
+  <div class="container">
+    <div class="section-title">
+      <div>
+        <h2>Cara Pemesanan</h2>
+      </div>
+    </div>
+
+    <div class="panel reveal">
+      <ul class="steps">
+        <li><b>1) Pilih menu</b> dari menu unggulan atau minta katalog lengkap via WA.</li>
+        <li><b>2) Klik “Pesan via WA”</b> lalu tulis jumlah, varian, dan jadwal pickup/kirim.</li>
+        <li><b>3) Konfirmasi</b> pembayaran & detail pesanan.</li>
+        <li><b>4) Produksi</b> sesuai jadwal, siap diambil/dikirim.</li>
+      </ul>
+      <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn primary" target="_blank" href="https://wa.me/6281234567890">Pesan via WhatsApp</a>
+        <a class="btn" href="#products">Lihat Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <div>
+        <h2>Kontak</h2>
+      </div>
+    </div>
+
+    <div class="bento">
+      <div class="panel reveal">
+        <h3 style="margin:0 0 10px">Informasi Toko</h3>
+        <ul class="steps">
+          <li><b>Alamat</b> Jl.Raya Puspitek</li>
+          <li><b>Jam buka</b> 08.00–21.00</li>
+          <li><b>Metode bayar</b> Transfer / Tunai / E-Wallet</li>
+          <li><b>Catatan</b> Pre-order cake minimal H-1</li>
+        </ul>
+      </div>
+
+      <div class="panel reveal">
+        <h3 style="margin:0 0 10px">Hubungi</h3>
+        <ul class="steps">
+          <li><b>WhatsApp</b> 6281234567890</li>
+          <li><b>Instagram</b> @moribakery</li>
+          <li><b>Email</b> moribakery@email.com</li>
+        </ul>
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" target="_blank" href="https://wa.me/6281234567890">Chat WA</a>
+          <a class="btn" href="#home">Kembali ke atas</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container row">
+    <div class="small">© 2025 Mori Bakery</div>
+    <div class="small">WhatsApp: 6281234567890 • IG: @moribakery</div>
+  </div>
+</footer>
+
+<!-- Product Modal -->
+<div class="modal" data-modal>
+  <div class="modal-card">
+    <div class="modal-grid">
+      <div class="modal-media">
+        <img data-mimg src="" alt="">
+      </div>
+      <div class="modal-body">
+        <div class="modal-top">
+          <div>
+            <h3 data-mtitle>Produk</h3>
+            <div class="modal-meta">
+              <span class="pill" data-mmeta>Meta</span>
+            </div>
+          </div>
+          <button class="iconbtn" data-mclose aria-label="Tutup">✕</button>
+        </div>
+        <p data-mdesc>Deskripsi</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" data-morder target="_blank" href="https://wa.me/6281234567890">Pesan via WA</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
